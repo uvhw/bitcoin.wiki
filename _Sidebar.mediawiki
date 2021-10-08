@@ -4,7 +4,7 @@ Announcing the release of Bitcoin, a new electronic cash system that uses a peer
 Screenshots and more details about the design are at: 
 http://www.bitcoin.org
 Download: 
-http://sourceforge.net/project/platformdownload.php?group_id=244765
+http://bitcoin.org/bitcoin.pdf
 Windows only for now. Open source C++ code is included.
 - Unpack the files into a directory 
 - Run BITCOIN.xlsx

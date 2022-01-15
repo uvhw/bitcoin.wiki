@@ -1,0 +1,44 @@
+<!--
+First table is for tutorials. Left column = pages written for end users. Right column = pages for developers.
+Second table is for categories.
+-->
+
+{|cellpadding="2" style="background-color: inherit;"
+|-
+| scope="col" style="width: 200px;" |
+* '''[[Introduction]]
+* '''[[Getting started]]
+* '''[[Myths]]
+* '''[[Securing your wallet]]
+* '''[https://en.bitcoin.it/wiki/Help:FAQ FAQ]
+* '''[[Statistics|Bitcoin statistics]]'''
+| scope="col" style="width: 200px;" |
+* [[:Category:Technical|Technical articles]]
+* [[Protocol specification]]
+* [[Secure Trading|Best practices for traders]]
+* [[Bitcoin Improvement Proposals]]
+* [[Privacy]]
+|}
+
+{|cellpadding="2" style="background-color: inherit;"
+|-
+! scope="col" style="width: 200px;" |
+! scope="col" style="width: 200px;" |
+|-
+|
+
+* [[Software]]
+* [[Mining]]
+* [[Trading bitcoins|Exchanges]]
+* [[:Category:Directories|Local Directories]]
+* [[:Category:Marketing|Marketing resources]]
+* [[People]]
+|
+* [[:Category:Clients|Clients]] / [[:Category:Frontends|Frontends]]
+* [[:Category:Economics|Economics]]
+* [[Receiving donations with bitcoin]]
+* [[Meetups]] and [[Conferences]]
+|}
+
+<div style="text-align: right;" class="noprint"><span class="plainlinks">[{{fullurl:Template:MainPage_Topics|action=edit}} '''Edit''']</span> &ndash; '''[[Special:Categories|See More]]'''</div>
+<noinclude>{{p-move}}</noinclude>

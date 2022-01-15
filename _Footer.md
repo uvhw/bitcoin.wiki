@@ -1,0 +1,1 @@
+![Vòi BTC](https://share.icloud.com/photos/060K9deVmtOHqJFLqaDgZq6mA)

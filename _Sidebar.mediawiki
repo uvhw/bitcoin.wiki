@@ -20,6 +20,10 @@ next 4 years: 2,625,000 coins
 next 4 years: 1,312,500 coins 
 etc...
 When that runs out, the system can support transaction fees if needed. It's based on open market competition, and there will probably always be nodes willing to process transactions for free.
-Posted by uvhw Thứ6 Ngày 08 Tháng 10 Năm 2021
+Posted by uvhw Thứ 6 Ngày 08 Tháng 10 Năm 2021
 
 =====
+donate:
+1GwvLW9qJ8uaYjew3cFvPiqxViWhuU1pKT   
+
+=======

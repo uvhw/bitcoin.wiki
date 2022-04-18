@@ -1,1 +1,1 @@
-[Main Page](https://bitcoin.it/usersupercute/Main_page)
+[Main Page](https://bitcoin.it/editor:Satoshi-Nakamoto/Main_page)
